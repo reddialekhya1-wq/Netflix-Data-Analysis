@@ -89,12 +89,9 @@ Netflix-Data-Analysis/
 ## 🚀 How to Run
 
 ```bash
-git clone <repository-link>
+git clone https://github.com
 cd Netflix-Data-Analysis
 
-pip install -r requirements.txt
-
-python main.py
 ```
 
 ---
